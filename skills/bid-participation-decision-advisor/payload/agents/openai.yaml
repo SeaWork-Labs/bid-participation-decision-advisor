@@ -1,0 +1,23 @@
+version: "3.1.1"
+display_name: 投标智囊｜项目参与决策官
+display_name_en: Bid Participation Decision Advisor
+short_description: 结合资格、企业能力、商务与履约风险，形成有证据的投标参与建议
+description: 评估采购项目与企业能力及经营约束的适配度，识别资格硬门槛、交付资源、商务合同风险与待核实事项；不虚构中标概率、利润或竞争数据。
+default_prompt: 使用 $bid-participation-decision-advisor 分析我提供的项目文件和企业情况，给出有出处的参与建议、风险条件及关键待办。
+examples_zh:
+- 结合这份招标文件和我公司的资质、业绩及人员情况，判断是否值得参与，指出关键证据和信息缺口。
+- 帮我做这个项目的投标决策分析，区分硬性资格风险、交付能力、商务风险和可通过澄清解决的问题。
+- 根据我提供的预算成本、工期和团队资源，比较参与与不参与的主要利弊；不确定的数据请标出来，不要估中标率。
+examples_en:
+- Assess whether we should bid based on this tender and our licenses, references and
+  team, citing key evidence and gaps.
+- Analyze this bid decision by separating eligibility gates, delivery capacity, commercial
+  risks and questions that clarification could resolve.
+- Compare the main pros and cons of bidding using the cost, schedule and staffing
+  data I provide; flag unknowns and do not invent win odds.
+interface:
+  display_name: 投标智囊｜项目参与决策官
+  short_description: 评估项目参与条件并梳理关键风险与待办
+  icon_small: ./assets/icon.png
+  icon_large: ./assets/icon.svg
+  default_prompt: 使用 $bid-participation-decision-advisor 评估采购项目的资格、适配、资源和商务风险，列出条件化参与建议。
